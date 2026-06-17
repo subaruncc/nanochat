@@ -220,3 +220,5 @@ If you find nanochat helpful in your research cite simply as:
 ## License
 
 MIT
+
+[日本語版 README はこちら](README_ja.md)
